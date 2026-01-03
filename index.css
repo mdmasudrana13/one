@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.bki {
+    background-image: url(img/images.jfif);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 400px;
+    width: 95%;
+    margin: 20px;
+    padding: 10px;
+}
+
+h1 {
+    color: white;
+    text-align: center;
+    font-size: 50px;
+}
+
+.p1 {
+    margin: 20px;
+    color: aliceblue;
+    text-align: center;
+}
+
+.button1 {
+    display: block;
+    justify-content: center;
+    background-color: tomato;
+    margin-top: 20px;
+    margin: 20;
+    padding: 10px;
+
+}
+
+.bt1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.div2 {
+    justify-content: center;
+}
+
+.div3 {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    margin: 20px;
+}
+
+.buttonn2 {
+    margin: 5px;
+    background-color: rgb(240, 233, 233);
+    height: 50px;
+    width: 60px;
+}
+
+.buttonn2 {
+    margin: 5px;
+    background-color: rgb(240, 233, 233);
+    height: 50px;
+    width: 60px;
+}
+
+.buttonn2 {
+    margin: 5px;
+    background-color: rgb(240, 233, 233);
+    height: 50px;
+    width: 60px;
+    padding: 10px;
+}
+
+.btn3 {
+    border: 2px solid red;
+    color: crimson;
+}
+.div4{
+    display: flex;
+    justify-content: center;
+}
+input{
+ text-align: center;
+ color:red;
+ border: none;
+outline: none;
+border-bottom:1px solid black;
+
+}
+.OurDonate{
+    margin:20px ;
+     margin-top:50px;
+    text-align: center;
+    font-size:30px;
+    font-weight: bolder;
+} 
+.p30{
+    
+    max-width:500px ;
+    margin:2px ;
+    text-align: center;
+}
+.div5{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.div6{
+    height:250px ;
+    width:250px;
+    background-color: rgb(197, 228, 228);
+    margin:30px ;
+    padding:10px ;
+}
+.pd6{
+    margin:20px 10px 10px 0px;
+}
+.div7{
+     height:250px ;
+    width:250px;
+    background-color: rgb(221, 203, 218);
+    margin:30px ;
+    padding:10px ;
+
+}
+.div8{
+     height:250px ;
+    width:250px;
+    background-color: rgb(252, 239, 129);
+    margin:30px ;
+    padding:10px ;
+
+}
+.box {
+  display: inline-block;
+  width: 22%;
+}
